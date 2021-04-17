@@ -21,7 +21,7 @@ An assessment of how the Catalyst Funding Process can be reorienting from top-do
 A repository adapting Quality Assurance Maturity-Models to progress distributed autonomous organisation (DAO) to Institutional Audit Standards.
 Revising a Blockchain Maturity Model to progress DAOs to Institutional Audit Standards
 
-# 5.F QA Assessment of Catalyst Funding Process - Blockchain Maturity Model
+## 5.F QA Assessment of Catalyst Funding Process - Blockchain Maturity Model
 
 An assessment of where the Catalyst Funding Process fits in the Blockchain Maturity Model? Can Catalyst Funding progress DAOs to Institutional Audit Standards?
 
