@@ -3,7 +3,7 @@
 A repository applying existing best practice open-source community standards and methods to all Catalyst Projects.
 The QA-DAO project has commenced with a GitHub organization. The owner is the "CEO" of the GitHub Organization. Our members are open-source partners working with the owner to implement the Project and our collaborators are the wider open-source community.
 
-## 5.1.1 QA Assessment of Catalyst Funding Process – Open Source
+## 5.1.2 QA Assessment of Catalyst Funding Process – Open Source
 
 An assessment of to what degree the Catalyst Funding Process is open source.
 
