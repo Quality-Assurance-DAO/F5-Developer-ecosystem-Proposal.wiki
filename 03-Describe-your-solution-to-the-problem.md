@@ -1,5 +1,5 @@
-Distribute Trust & facilitate co-operation.
+> Distribute Trust & facilitate co-operation.
 
-Apply open-source methods to Cardano.
+> Apply open-source methods to Cardano.
 
-Adopt maturity standards in distributed organizations.
+> Adopt maturity standards in distributed organizations.
